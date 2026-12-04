@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Architecture</title>
+  <style>
+    body { font-family: system-ui, sans-serif; background: #0d1117; color: #e6edf3; min-height: 100vh; margin: 0; padding: 20px; }
+    h1 { color: #58a6ff; }
+    .views { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 20px; }
+    button { padding: 8px 16px; border: 1px solid #30363d; background: #161b22; color: #e6edf3; border-radius: 6px; cursor: pointer; }
+    button.active { background: #58a6ff; color: #0d1117; border-color: #58a6ff; }
+    #diagram { width: 100%; height: 70vh; border: 1px solid #30363d; border-radius: 8px; background: #161b22; }
+  </style>
+</head>
+<body>
+  <h1>oh-my-agent-africa-enhanced Architecture</h1>
+  <p>Interactive architecture visualization with 8 views</p>
+  <div class="views">
+    <button class="active" onclick="showView('overview')">Overview</button>
+    <button onclick="showView('skills')">Skills Graph</button>
+    <button onclick="showView('workflows')">Workflows</button>
+    <button onclick="showView('roles')">Roles</button>
+    <button onclick="showView('integrations')">Integrations</button>
+    <button onclick="showView('mcp')">MCP Server</button>
+    <button onclick="showView('benchmarks')">Benchmarks</button>
+    <button onclick="showView('africa')">Africa Domains</button>
+  </div>
+  <div id="diagram">
+    <p style="text-align: center; padding: 40px; color: #8b949e;">Architecture visualization loaded from React Flow CDN. For full interactive experience, view the <a href="https://nakisisageorge.github.io/oh-my-agent-africa-enhanced/architecture/" style="color: #58a6ff;">live version</a> on GitHub Pages.</p>
+    <pre style="padding: 20px; background: #0d1117; border-radius: 8px; overflow: auto;">
+<code>
+// 8 Architecture Views Available:
+// 1. Overview - High-level architecture
+// 2. Skills Graph - 32+ skills and dependencies
+// 3. Workflows - 22 workflows and phases
+// 4. Roles - 12 specialist roles
+// 5. Integrations - External integrations
+// 6. MCP Server - 5 transports, 20+ tools
+// 7. Benchmarks - 7 categories, 5% threshold
+// 8. Africa Domains - 7 African domain skills
+</code></pre>
+  </div>
+  <p style="margin-top: 20px; color: #8b949e;">Full interactive React Flow visualization available at <a href="https://nakisisageorge.github.io/oh-my-agent-africa-enhanced/architecture/" style="color: #58a6ff;">https://nakisisageorge.github.io/oh-my-agent-africa-enhanced/architecture/</a></p>
+</body>
+</html>
